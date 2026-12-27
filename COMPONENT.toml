@@ -1,17 +1,17 @@
 [component]
-name = "transaction-manager"
+name = "SigmaOS-transaction-manager"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Journaled transaction engine — atomic multi-file ops with rollback journal"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["journaled-tx", "atomic-ops", "crash-recovery", "undo-log"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "cargo test: 14 tests green (unit + CLI crash-recovery); clippy -D warnings clean"
+next_milestone = "Delta compression; txdir locking; savepoints"

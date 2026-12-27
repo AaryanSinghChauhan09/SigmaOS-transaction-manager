@@ -1,18 +1,18 @@
 [package]
-name = "transaction_manager"
+name = "sigmaos_transaction_manager"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: transaction-manager"
-repository = "https://github.com/AaryanSinghChauhan09/transaction-manager"
+description = "Journaled transaction engine — atomic multi-file ops with rollback journal"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "transaction_manager_lib"
+name = "sigmaos_transaction_manager_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
@@ -22,6 +22,7 @@ log = "0.4"
 
 [dev-dependencies]
 pretty_assertions = "1.4"
+tempfile = "3"
 
 [features]
 default = []
@@ -30,3 +31,7 @@ default = []
 opt-level = 3
 lto = true
 codegen-units = 1
+
+[[bin]]
+name = "sigmaos-transaction-manager"
+path = "src/main.rs"
