@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Journaled transaction engine — atomic multi-file ops with rollback journal
- Journaled transaction engine — atomic multi-file ops with rollback journal
+ SigmaOS component: Journaled transaction engine — atomic multi-file ops with rollback journal
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
