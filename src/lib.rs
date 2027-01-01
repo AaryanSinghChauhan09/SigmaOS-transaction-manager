@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Journaled transaction engine for SigmaOS.
 //!
 //! A transaction is a sequence of file operations (create/write/delete/

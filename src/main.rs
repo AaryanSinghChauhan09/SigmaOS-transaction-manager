@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-transaction-manager — journaled transaction CLI.
 //!
 //! commands:
