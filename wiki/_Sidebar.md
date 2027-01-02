@@ -1,6 +1,7 @@
 ## SigmaOS-transaction-manager
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-transaction-manager — Development Plan
 - [transaction-manager_Wiki](transaction-manager_Wiki.md) — SigmaOS-transaction-manager Component Wiki
 
 ## Fleet
